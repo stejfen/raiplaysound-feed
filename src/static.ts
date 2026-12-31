@@ -12,6 +12,8 @@ const podcasts = [
   }
 ]
 
+const audiobooks: typeof podcasts = []
+
 const allFeeds = [...podcasts, ...audiobooks]
 
 const sortedPodcasts = [...podcasts].sort((a, b) =>
